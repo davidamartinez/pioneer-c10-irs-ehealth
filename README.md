@@ -27,3 +27,6 @@ The 2024 INE/SNS counts are transcribed from frozen v5 output, not independently
 The original archive contains both Jupyter notebooks, raw data exports and processed outputs; it has been recovered but is not yet committed here. This repository reproduces the threshold calculations from the aggregate data, not the full original raw-data pipeline. Review redistribution rights and group approval before publishing raw exports or unpublished drafts. No license has been assigned pending group agreement.
 
 Historical node architecture is separate from the modern API analogy. Regional boundaries are provisionally reconciled; averages do not describe individual pharmacies. Scenario distributions are not forecasts. Zero wallet utilization has no finite cost-recovery threshold for positive costs and is excluded from the slider domain.
+
+### Reproducibility audit (1 December 2026)
+Both recovered v5 notebooks were executed successfully and all 13 regenerated processed CSVs matched the archived tables within numerical tolerance. See [audit report](AUDIT.md) and the frozen [Spearman coefficients](data/sensitivity_rank_correlations.csv) and [tornado endpoints](data/sensitivity_tornado.csv). Browser and full cross-language suite validation remain open.

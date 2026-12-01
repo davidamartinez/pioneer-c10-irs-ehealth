@@ -11,4 +11,6 @@ The v5 NUTS2-to-SNS crosswalk is 11→Norte; 19→Centro; 1D,1A,1B→Lisboa e Va
 
 The dashboard expands slider bounds beyond v5 reference ranges for exploration and includes a zero incremental provider-cost scenario. The tornado retains v5 endpoint ranges, holding other parameters at the user's current settings. The affordability panel adds an explicitly conditional annual shortfall, distinguishes recurring infeasibility from upfront subsidy, and uses the original v5 F_max equation. Spearman coefficients are rounded frozen results, not recomputed on slider changes.
 
-Open tasks: publish source notebooks and raw exports after permission review; re-run and document the full pipeline; verify original source citations and geographic crosswalk.
+Open tasks: publish source notebooks and raw exports after permission review; verify original source citations and geographic crosswalk.
+ 
+The original pipeline has now been rerun successfully; see [audit](../AUDIT.md). The frozen tornado and rank-correlation CSVs are transcribed verbatim from the regenerated/archived outputs.
